@@ -1,4 +1,5 @@
-### [Notebook 1: Delayed-Wave Interference](01_delayed_wave_interference.ipynb)
+# Gravitational-Wave Lensing
+
 
 An undergraduate computational physics project exploring gravitational-wave lensing using numerical simulations in Python.
 
@@ -8,7 +9,7 @@ B.Sc. Physics, Presidency University, Kolkata
 
 ## Project Overview
 
-### Notebook 1: Delayed-Wave Interference
+### [Notebook 1: Delayed-Wave Interference](01_delayed_wave_interference.ipynb)
 - Frequency-dependent interference of two delayed waves.
 - Comparison of 10 ms and 20 ms time delays.
 - Numerical peak detection and analytical validation.
