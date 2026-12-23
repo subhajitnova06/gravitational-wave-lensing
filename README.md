@@ -1,4 +1,4 @@
-# Gravitational-Wave Lensing
+### [Notebook 1: Delayed-Wave Interference](01_delayed_wave_interference.ipynb)
 
 An undergraduate computational physics project exploring gravitational-wave lensing using numerical simulations in Python.
 
